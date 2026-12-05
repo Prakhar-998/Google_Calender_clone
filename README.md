@@ -42,7 +42,12 @@ cd Google_Calender_clone
 npm install
 ```
 
-**3.Run**
+**3. Environment**
+```bash
+cp .env.example .env   # then add your Supabase project URL and anon key
+```
+
+**4. Run**
 ```bash
 npm run dev
 ```
